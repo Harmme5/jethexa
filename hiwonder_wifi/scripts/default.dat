@@ -1,0 +1,35 @@
+# Modifying, renaming, moving, or deleting this file will make this project inoperable
+# 修改、重命名、移动、删除这个文件将使本项目无法运行
+
+mode: ap
+iface: wlan0
+reset_all: false
+led_enable: true
+led_pin: 24
+log_file: hiwonder_wifi.log
+
+dependens:
+        - "hostapd"
+        - "ip"
+        - "dnsmasq"
+        - "iw"
+        - "create_ap"
+        - "haveged"
+
+ap:
+  ssid: ''
+  password: hiwonder
+  freq_band: 2.4
+  channel: 7
+  gateway: 192.168.149.1
+  nat: eth0
+  country: CN
+
+sta:
+  ssid: ''
+  password: ''
+  akm_type: WPA2PSK
+  cipher_type: CCMP
+  timeout: 30
+
+

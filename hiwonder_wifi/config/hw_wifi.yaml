@@ -1,0 +1,19 @@
+mode: ap
+log_file: /home/hiwonder/hiwonder_wifi/log/hw_wifi.log
+active_profile: ''
+
+ap:
+  ssid: ''
+  password: hiwonder
+  freq_band: 2.4
+  channel: 7
+
+profiles: {}
+
+sta:
+  ssid: xxxxxx
+  password: xxxxxxxx
+  timeout: 30
+  dns:
+    - 223.5.5.5
+    - 114.114.114.114
